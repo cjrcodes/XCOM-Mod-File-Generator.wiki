@@ -1,7 +1,7 @@
 ![XCOM Mod File Generator Logo](https://github.com/cjrcodes/XCOM-Mod-File-Generator/blob/master/images/xcomheaderimg.jpg)
 
 ## What is the XCOM Mod File Generator?
-XCOM Mod File Generator is a configuration file generator for mods for the popular PC game, XCOM 2. Currently, it generates XComContent.ini and XComGame.int files, primarily for squadmate and clothing/gear mods. The purpose 
+XCOM Mod File Generator is a configuration file generator for mods for the popular PC game, XCOM 2. Currently, it generates XComContent.ini and XComGame.int files, primarily for squadmate and clothing/gear mods. This helps modders write and configure these files significantly faster.
 
 ## Description for those unfamiliar with XCOM or mods
 Imagine your favorite video game character, say Super Mario, or even your favorite fictional character. Also imagine you love to play the game XCOM, so much so that you would like your favorite character to appear in XCOM. So you learn how to mod (modify game files) XCOM so you can get your character in. You need configuration files for your mod so the game knows that your character's clothing and body parts should appear in-game and what you can do with those parts in-game. With this generator, you specify what parts you'd like (If your favorite character is Mario, select the Head part type if you want to only import his head), specify the other details from the rest of your modding, take the files generated, and include them in your project in the proper folders. Done! There is more to it, but this project simplifies writing configuration files by orders of magnitude and saves you a lot of time. I know because I've used it with my own mods (@cjrcodes).
