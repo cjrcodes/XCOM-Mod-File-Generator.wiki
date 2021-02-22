@@ -17,7 +17,7 @@ All those details get filled in as strings from the form input provided by the u
 
 ### How many config lines get generated?
 
-Generally, it starts with how many genders get selected (as all genders selected get a copy of all selected parts and selected armors). Max, 2 genders are selected. That is genders selected times the number of part types selected times the number of part types that support armor templates (if armor templates are selected).
+Generally, it starts with how many genders get selected (as all genders selected get a copy of all selected parts and selected armors). Max, 2 genders are selected. That is genders selected times the number of part types selected times the number of armor templates (if armor templates are selected, along with valid part types).
 
 ## Functions (found in main.js, the main file for the project)
 
