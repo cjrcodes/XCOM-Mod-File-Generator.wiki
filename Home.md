@@ -7,7 +7,7 @@ XCOM Mod File Generator is a configuration file generator for mods for the popul
 Imagine your favorite video game character, say Super Mario, or even your favorite fictional character. Also imagine you love to play the game XCOM, so much so that you would like your favorite character to appear in XCOM. So you learn how to mod ("mod" is short for modification or modify, in this case, modify game files) XCOM so you can get your character in. You need configuration files for your mod so the game knows that your character's clothing and body parts should appear in-game and what you can do with those parts in-game. With this generator, you specify what parts you'd like (e.g. If your favorite character is Mario, select the Head part type if you want to only import his head), specify the other details from the rest of your modding, take the files generated, and include them in your project in the proper folders. Done! There is more to it, but this project simplifies writing configuration files by orders of magnitude and saves you a lot of time. I know because I've used it with my own mods (@cjrcodes).
 
 ## How it works
-Configuration files can be thought of being made up of strings (In the computer science/programming sense), so this project utilizes that in the process of writing files. **_XComContent_** files only contain a file header and body part template configs 
+Configuration files can be thought of being made up of strings (in the computer science/programming sense), so this project utilizes that in the process of writing files. **_XComContent_** files only contain a file header and body part template configs 
 
 ### Here is an example of a body part template config:
 
